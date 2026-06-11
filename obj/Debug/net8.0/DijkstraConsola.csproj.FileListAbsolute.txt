@@ -1,0 +1,14 @@
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\bin\Debug\net8.0\DijkstraConsola.exe
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\bin\Debug\net8.0\DijkstraConsola.deps.json
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\bin\Debug\net8.0\DijkstraConsola.runtimeconfig.json
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\bin\Debug\net8.0\DijkstraConsola.dll
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\bin\Debug\net8.0\DijkstraConsola.pdb
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.AssemblyInfoInputs.cache
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.AssemblyInfo.cs
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.csproj.CoreCompileInputs.cache
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.dll
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\refint\DijkstraConsola.dll
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.pdb
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\DijkstraConsola.genruntimeconfig.cache
+C:\Users\lucia\Documents\Windows Forms App (.NET Framework)\obj\Debug\net8.0\ref\DijkstraConsola.dll
