@@ -1,111 +1,73 @@
-# Proyecto: Algoritmo de Dijkstra en C#
+# Simulador de Grafos con Dijkstra y Floyd-Warshall
 
-Aplicacion en C# (.NET Windows Forms) que implementa desde cero el algoritmo de Dijkstra para calcular rutas mas cortas en un grafo dirigido con pesos positivos.
-
-## Estructura del proyecto
-
-```text
-DijkstraConsola.csproj
-Program.cs
-MainForm.cs
-Nodo.cs
-Arista.cs
-Grafo.cs
-Dijkstra.cs
-.vscode/tasks.json
-.vscode/launch.json
-README.md
-```
+Proyecto en Python para Visual Studio Code con interfaz grafica usando Tkinter.
 
 ## Requisitos
 
+- Python 3 instalado.
 - Visual Studio Code.
-- Extension C# Dev Kit o C# para VS Code.
-- SDK de .NET instalado.
+- Tkinter disponible. En Windows normalmente viene incluido con Python.
 
-Puedes verificar el SDK con:
+## Ejecutar
 
-```bash
-dotnet --version
+Abre la terminal en esta carpeta y ejecuta:
+
+```powershell
+python main.py
 ```
 
-## Como ejecutar en Visual Studio Code
+Si PowerShell muestra que `python` no se reconoce como comando, instala Python desde `python.org` o desde Microsoft Store y marca la opcion `Add python.exe to PATH` durante la instalacion. Luego cierra y vuelve a abrir Visual Studio Code.
 
-1. Abre Visual Studio Code.
-2. Selecciona `File > Open Folder`.
-3. Abre la carpeta donde esta este proyecto.
-4. Abre una terminal integrada con `Terminal > New Terminal`.
-5. Ejecuta:
+## Funciones
 
-```bash
-& "C:\Program Files\dotnet\dotnet.exe" restore
-& "C:\Program Files\dotnet\dotnet.exe" run
-```
+- Crear nodos haciendo clic en el Canvas.
+- Mover nodos arrastrandolos con el mouse.
+- Mostrar cada nodo como circulo numerado.
+- Crear aristas dirigidas seleccionando dos nodos.
+- Pedir el peso de cada arista con un cuadro de dialogo.
+- Validar pesos positivos.
+- Dibujar aristas como flechas.
+- Mostrar el peso encima de cada flecha.
+- Elegir el nodo inicial.
+- Elegir el metodo de calculo: Dijkstra o Floyd-Warshall.
+- Calcular caminos minimos desde el nodo inicial hacia todos los destinos.
+- Generar automaticamente un grafo indicando cuántos nodos y cuántas aristas quieres.
+- Con Dijkstra, explicar la seleccion de nodos con menor distancia acumulada y predecesores.
+- Con Floyd-Warshall, calcular la matriz completa internamente y mostrar solo los caminos que parten del nodo inicial.
+- Mostrar una tabla con `Nodo inicial`, `Nodo destino`, `Distancia minima`, `Ruta mas corta` y `Funcionamiento del camino corto`.
+- La tabla tambien muestra la `Suma de pesos` del camino encontrado.
+- La tabla muestra el tiempo de ejecucion del algoritmo en milisegundos.
+- Mostrar una tarjeta de respuesta con la ruta mas corta general desde el nodo inicial.
+- Mostrar automaticamente la ruta mas corta encontrada, sin necesidad de seleccionar una fila.
+- Al seleccionar una fila, mostrar la ruta seleccionada y resaltarla individualmente.
+- Panel de resultados con desplazamiento vertical, tabla con scroll y cuadro de detalle para leer la explicacion completa.
+- Boton para reiniciar resultados sin borrar el grafo.
+- Boton para comparar Dijkstra vs Floyd-Warshall desde el mismo nodo inicial.
+- Boton para ver la matriz completa de Floyd-Warshall.
+- Seleccionar una fila de la tabla para resaltar solamente esa ruta especifica.
+- Limpiar el grafo y construir uno nuevo libremente.
+- Dibujar aristas dirigidas como curvas tipo parabola para reducir superposiciones.
 
-Tambien puedes presionar `F5` en Visual Studio Code para depurar usando la configuracion incluida en `.vscode/launch.json`.
+## Clases
 
-## Interfaz del programa
+- `Nodo`
+- `Arista`
+- `Grafo`
+- `SimuladorGrafos`
 
-La ventana permite:
+## Uso
 
-- Agregar nodos.
-- Agregar aristas con origen, destino y peso.
-- Ver la lista de aristas.
-- Ver la matriz de costos.
-- Seleccionar origen y destino.
-- Ejecutar Dijkstra y ver las rutas encontradas.
-
-## Ejemplo de prueba con nodos numericos
-
-Nodos:
-
-```text
-1
-2
-3
-4
-5
-6
-7
-```
-
-Aristas:
-
-```text
-1 -> 2 = 10
-1 -> 3 = 18
-2 -> 3 = 6
-2 -> 5 = 3
-3 -> 4 = 3
-3 -> 6 = 20
-4 -> 3 = 2
-4 -> 7 = 2
-5 -> 4 = 6
-5 -> 7 = 10
-7 -> 3 = 10
-7 -> 6 = 5
-```
-
-Al ejecutar Dijkstra desde el nodo `1`, el resultado esperado es:
-
-```text
-1 -> 1 = 0
-1 -> 2 = 10
-1 -> 3 = 16
-1 -> 4 = 19
-1 -> 5 = 13
-1 -> 6 = 26
-1 -> 7 = 21
-```
-
-Las rutas correspondientes son:
-
-```text
-1 -> 1: 1
-1 -> 2: 1 -> 2
-1 -> 3: 1 -> 2 -> 3
-1 -> 4: 1 -> 2 -> 5 -> 4
-1 -> 5: 1 -> 2 -> 5
-1 -> 6: 1 -> 2 -> 5 -> 4 -> 7 -> 6
-1 -> 7: 1 -> 2 -> 5 -> 4 -> 7
-```
+1. Presiona `Modo agregar nodo`.
+2. Haz clic en el Canvas para crear nodos.
+3. Para mover un nodo, mantenlo presionado y arrastralo.
+4. Presiona `Modo agregar arista`.
+5. Haz clic en el nodo origen y luego en el nodo destino.
+6. Ingresa un peso positivo.
+7. Opcionalmente, indica cantidad de nodos y aristas y presiona `Generar grafo aleatorio`.
+8. Selecciona el nodo inicial.
+9. Selecciona `Dijkstra` o `Floyd-Warshall`.
+10. Presiona `Calcular caminos mas cortos`.
+11. Revisa la tabla de resultados, tiempo de ejecucion, suma de pesos y explicacion de cada ruta.
+12. Usa `Comparar Dijkstra vs Floyd-Warshall` para contrastar los metodos.
+13. Usa `Ver matriz Floyd-Warshall` para revisar la matriz completa.
+14. Selecciona una fila para resaltar el camino correspondiente.
